@@ -1,0 +1,12 @@
+{
+  "name": "tits-ai-mod",
+  "version": "1.0.0",
+  "description": "Standalone, update-resilient, zero-contamination AI Dialogue Mod for Trials in Tainted Space (TiTS 0.9.170+)",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "engines": {
+    "node": ">=16.13.0"
+  }
+}

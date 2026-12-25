@@ -1,0 +1,6142 @@
+{
+  "generatedAt": "2026-12-25T01:48:19.978Z",
+  "summary": {
+    "completedBatch1": 37,
+    "technicalStubs": 4,
+    "batch2": 70,
+    "batch3a": 114,
+    "batch3b": 247,
+    "batch4": 131,
+    "totalToAuthor": 562,
+    "projectedFinalV11": 599,
+    "skippedCount": 90,
+    "unassignedCount": 0
+  },
+  "batches": {
+    "batch2": [
+      {
+        "charId": "able",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "aina",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "anyxine",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "arakei",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "big_t",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bizzy",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "busky",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "chaurmine",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "cherry",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "ciaran",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "dane",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "don",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ellie",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "eloise",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "embry",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "emmy",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "erika",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "erra",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "flurry",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "frostwyrm",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "fyn",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "haley",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "hand_so",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "inessa",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "jana",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "jasvalla",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "josie",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kaede",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "karrah",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kelly",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "khorgan",
+        "batch": "batch2",
+        "category": "Boss",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kiki",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kimber",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kiona",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lane",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lieve",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lorelei",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "luca",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lumi",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lund",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "malai",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "mirrin",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "monika",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "naleen",
+        "batch": "batch2",
+        "category": "Recurring Enemy",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [
+          "naleen_futa"
+        ],
+        "foldedBustKeys": [
+          "naleen_futa"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "narc",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "nastizia",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "nykke",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "quaelle",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "quinn",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "rival",
+        "batch": "batch2",
+        "category": "Recurring Enemy",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "jack_rival",
+          "jill_rival"
+        ],
+        "foldedBustKeys": [
+          "jack",
+          "jill"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "rivet",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "riya",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "roxy",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "saendra",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "sela",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "shade",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "shou",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sophora",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "station_mistress",
+        "batch": "batch2",
+        "category": "Boss",
+        "tier": 1,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "strict_9",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sylvie",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "synphia",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "taivra",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "tamtam",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "tessa",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "tuuva",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vark",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "velika",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "venus",
+        "batch": "batch2",
+        "category": "Recurring Enemy",
+        "tier": 1,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "verusha",
+        "batch": "batch2",
+        "category": "Persistent NPC",
+        "tier": 1,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      }
+    ],
+    "batch3a": [
+      {
+        "charId": "agrosh",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "aliss",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "anarrie",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "arine",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "artie",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "aurora",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "bea",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "betsy",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "bianca",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "brynn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "burt",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "carl",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "carmelita",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "catalina",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "ceria",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "chance",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "colenso",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "defilednursedroid1",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "nurse_mask"
+        ],
+        "foldedBustKeys": [
+          "nurse_mask"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "defilednursedroid2",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "nurse_defile"
+        ],
+        "foldedBustKeys": [
+          "nurse_defile"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "defilednursedroid3",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "nurse_burn"
+        ],
+        "foldedBustKeys": [
+          "nurse_burn"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "delilah",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "dockmaster",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "doctorlash",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "drbadger",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "dulcie",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "emese",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "evening",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "fadil",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "farine",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "feruze",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "fisianna",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "flahne",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "focalor",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "gabchem",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "gene",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "geoff",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "giallo",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "ginny",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "goocubator",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "gwen",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "gwon",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "harru",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "heidrun",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "horkenn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "howinn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "ilaria",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "jade",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "jerome",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "jerynn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "johana",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "johana_creed"
+        ],
+        "foldedBustKeys": [
+          "creed"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "kally",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kane",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kara",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kaska",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kattomosgood",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kazra",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "kirila",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "krymhilde",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lerris",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "leyak",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "liamme",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "liriel",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "lola",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "mabbs",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "maria",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "marion",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "mhorgenn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "molli",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "myrgoldfemaledeserter",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "myrredfemaledeserter",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "nenne",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "nerrasa",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "nevrie",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "orroah",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "perdita",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "petr",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "pexiga",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "queenofthedeep",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "renvra",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "rklah",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "rusher",
+        "batch": "batch3a",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "tainted_rusher"
+        ],
+        "foldedBustKeys": [
+          "tainted_rusher_0"
+        ],
+        "existingV10": true
+      },
+      {
+        "charId": "sabrae",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "sally",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "seer",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "seifyn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "sellesy",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "semith",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "shelly",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "shizuya",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "simone",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "smee",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "terensha",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "teyaal",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "tika",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "torra",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "tyros",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "urbolg",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vahn",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vedice",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "velta",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vi",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "victoria",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vko",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "vulriks",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "xanthe",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "xotchi",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "yuri",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zaalt",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zarduk",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zea",
+        "batch": "batch3a",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zil9tail",
+        "batch": "batch3a",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zilfemale",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zilmale",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      },
+      {
+        "charId": "zilpack",
+        "batch": "batch3a",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": true
+      }
+    ],
+    "batch3b": [
+      {
+        "charId": "abomination",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "actuator",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ahsha",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "akane",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "alex",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "alexandra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "alvella",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "amara",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ambassador",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ambassador_leithan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "amma",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "angel",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "antrias",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "anzhela",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "arrette",
+        "batch": "batch3b",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "asennia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "astra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "atha",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "attica",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "azariah",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "babe",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "behemoth_alpha",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "alpha_behemoth"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "belle",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "berwyn",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "beth",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bhakar",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bixia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bl00m",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "black_void_juggernaut",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "blanc",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "dr_blanc"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "boshra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "brandt",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Gastigoth",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "brandy",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "brat",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "briget",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "briha",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bronco",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "broodmother",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bt",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "byron",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "calia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "callgirl",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cameron",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "canada",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "captain_holmes",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "captain_leoric",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "carrie",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "carry",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cass",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cerulleyan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "charles",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chestnut",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chiaki",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chief_neykkar",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chimera",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chrissy",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "chupacabro",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cleantha",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "commander_henderson",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "commander_schora",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "connie",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cora",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "corellah_dova",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "crimson",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cruff",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "crystal_shopkeeper",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cyan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cynthia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "daer_worm",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dahlia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [
+          "dahlia_sloan"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dahnahys",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dally",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "darius",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "darnock",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "deesl",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dohrahn_matron",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dollmaker",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dr_calnor",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dr_haswell",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dr_illustria_po",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dr_khan",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dr_lessau",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dreghan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "edan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ehstraffe",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ehura",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "eimear",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "elenora",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "elyrrin",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "elystiel",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "estallia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "estie",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "fazian",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "fei_an",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "fetch",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "fix",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "fungal_myr_queen",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "galina",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gayll",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "giala",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gil",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "godi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "grimald",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "guardian_of_flame",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hana",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "harem_twins",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "harper",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hepane",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "herman",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "holiday",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "horace_decker",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "horisha",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_warmistress",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ithzan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "iyla",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "james",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "jaqui_fassbin",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "jardi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "jarvis",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "jesse",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "juro",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "karnissa_pauug",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kasmiran",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Gastigoth",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kat",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kellah",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kirlarwe",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "korg_chief",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "krissy",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "krym",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kyris",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "landrailer",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ldc",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lg",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "liliana",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lilybelle",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lino",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lithium_flower",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "logan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "luna",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lyralla",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lys",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mags",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mai",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "maike",
+        "batch": "batch3b",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [
+          "overseer",
+          "overseer_maike"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "maja",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "marik",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "marina",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "matron_oserre",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mayren",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "megrez",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mica",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "midee",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "miko",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "millie",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milly",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mirian",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "myrna",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "myrra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "myssah",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "naomi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "natalie",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nayna",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nehzara",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "neil",
+        "batch": "batch3b",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nessa",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "niddhy",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nilekke",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nilo",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nimue",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nyrea_princess",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ogram",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ohrskun",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "orryx",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "overqueen_ysolte",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "pa_x",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "peck",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "peer",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "prai",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "pump_king",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "qailla",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "queen_fuzzlebottom",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "queen_irellia",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "queen_marsail",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "queen_scalla",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "quenton",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "raoh",
+        "batch": "batch3b",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "rat",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "reathe",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "relly",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "rizzon_zau",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "roo",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "roz",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "rummi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "rummaiyael"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "saec",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "salire",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sauwinn",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "scikoh",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "selene",
+        "batch": "batch3b",
+        "category": "Recurring Enemy",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sellera",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "servant",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "shalena",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "shiare",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "shierra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sierva",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "siobhan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sky_mother",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sloan",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "starz",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "stella",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "steph",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sunmi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "suze",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sydian_queen",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "syne",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "t4l0n",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tamani",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tamara",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tanis",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tank_kannon",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tara",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "terence",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Vesperia",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "teron",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tetra",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "thalia",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "thyvara",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tlako",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ula",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "una",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "uveto_taxi_vendor",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "vaande",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "valden",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "valeria",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "vermillion",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "vivi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "walnut",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "walt",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "xo_kui_tan_boss",
+        "batch": "batch3b",
+        "category": "Boss",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "yancy",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "yarasta",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "yoma",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "yzi",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zenn",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zephyr",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ziresh",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zodee",
+        "batch": "batch3b",
+        "category": "Persistent NPC",
+        "tier": 2,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      }
+    ],
+    "batch4": [
+      {
+        "charId": "behemoth_beta",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "behemoth_female",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "behemoth_hermaphrodite",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "behemoth_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bimbo",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "black_void_engineer",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "black_void_grunt",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "bothrioc_pidemme",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cockvine",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "consentacle",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [
+          "consentacle_vines"
+        ],
+        "foldedBustKeys": [
+          "consentacle_vines"
+        ],
+        "existingV10": false
+      },
+      {
+        "charId": "corona_flamer",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cream_cow",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cum_withdrawal_laquine",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cunt_snake",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "cyberpunk_cheetah_pirate",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "daer_wormling",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "divrani_chorus",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "divrani_cultist",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "cultist"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "divrani_gardener",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "gardener"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "dosed_korgonne",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "drink_cow",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "forge_hound",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "frog_girl",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gabilani",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gabilani_cyborg",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ganrael",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ganrael_knight",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "glowing_hyraxi_raider",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gold_myr_soldier",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [
+          "gold_myr_guard",
+          "gold_myr_pilot",
+          "gold_myr_rebel",
+          "gold_myr_bandit"
+        ],
+        "foldedBustKeys": [
+          "myr_gold_guard",
+          "myr_gold_pilot",
+          "myr_gold_rebel"
+        ],
+        "existingV10": false
+      },
+      {
+        "charId": "gold_remnant_fighter",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [
+          "gold_remnant_brute",
+          "gold_remnant_officer"
+        ],
+        "foldedBustKeys": [
+          "gold_remnant_brute",
+          "gold_remnant_si_officer"
+        ],
+        "existingV10": false
+      },
+      {
+        "charId": "goopleganger",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "goopleroozer",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gryvain",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "gryvain_techie",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "halloween_demon",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "honeypot_myr",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "huntress_vanae",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_biker",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [
+          "hyraxi_bike_raider"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_drugmonger",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_grenadier",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_raider",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_warbitch",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_witch",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "hyraxi_wrenchguard",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "infected_crewmember",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "infected_myrmedion",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "irradiated_divrani",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "jumper_interceptor",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "kaithrit_mercenary",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "korgonne_female",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "korgonne_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lapinara",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "large_cow",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "liferoot",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "lureling",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "maiden_vanae",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "merc_guard",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_amazon",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_bruiser",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_fertility_priestess",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_infiltrator",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_temptress",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_war_alpha",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "milodan_war_lion",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "mimbrane",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "naleen_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nuka_psyker",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nuka_raider",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nuka_rancher",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nym_foe",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nyrean_alpha",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "nyrean_beta",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "ovir_dancer",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "psi_clone",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "pyrotech",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "quadomme",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "queensguard",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "radglow",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "raskvel_female",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "raskvel_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "raskvel_trap",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "red_myr_commando",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [
+          "red_myr_front_guard",
+          "red_myr_bandit"
+        ],
+        "foldedBustKeys": [
+          "myr_red_guard"
+        ],
+        "existingV10": false
+      },
+      {
+        "charId": "rodenian_mechanic",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "salvager_brute",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "salvager_lion",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "salvager_tiger",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Misc",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sandworm",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "security_droid",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "security_guard",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tavros Station",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sexbot_female",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sexbot_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "shalin_hunter",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "shalin_shaman",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "slyveren_slavebreaker",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "soaked_raskvel",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "star_viper_pilot",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "stormguard_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Uveto",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sydian_cboy",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sydian_female",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sydian_herm",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "sydian_male",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tam_wolf",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Tarkus",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tarratch",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tarratch_slaver",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "tentacle_gardener",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Phaedra",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "the_silicone_eater",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "silicone_eater"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "thraggen",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Ship / Crew",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "venus_ziltrap",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "wall_dragon",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Zheng Shi",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "wetra_hound",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "wetraxxel_brawler",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Myrellion",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "whiskey_cow",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "New Texas",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_bangtail",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "bangtail"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_bruiser",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_enhanced_xo",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "enhanced_xo"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_goon_squad",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "goon_squad"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_grenadier",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "ganger_grenadier"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_gunner",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "ganger_gunner"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_hazardsuit_trooper",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "hazard_trooper"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_heavy",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "ganger_heavy"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_hydra",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_milkthief",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_riot_leader",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_rioter",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "ganger_rioter"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_sergeant",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_tech_savant",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "tech_savant"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_tech_thrall",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "tech_thrall"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zaika_techie",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Dhaal",
+        "foldedAliases": [
+          "ganger_techie"
+        ],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zil_hornet",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      },
+      {
+        "charId": "zil_hoverfly",
+        "batch": "batch4",
+        "category": "Generic Enemy",
+        "tier": 3,
+        "primaryLocation": "Mhen'ga",
+        "foldedAliases": [],
+        "foldedBustKeys": [],
+        "existingV10": false
+      }
+    ]
+  },
+  "skipped": [
+    {
+      "charId": "pc",
+      "reason": "technical_stub"
+    },
+    {
+      "charId": "pc_baby",
+      "reason": "technical_stub"
+    },
+    {
+      "charId": "bangtail",
+      "reason": "folded_alias",
+      "owner": "zaika_bangtail"
+    },
+    {
+      "charId": "breast_boobily",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "cocksock_vending_machine",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "dhaal_harem",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "doll",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "dr_blanc",
+      "reason": "folded_alias",
+      "owner": "blanc"
+    },
+    {
+      "charId": "enhanced_xo",
+      "reason": "folded_alias",
+      "owner": "zaika_enhanced_xo"
+    },
+    {
+      "charId": "fenraus",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "loaderbot_9000",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "nurse_burn",
+      "reason": "folded_alias",
+      "owner": "defilednursedroid3"
+    },
+    {
+      "charId": "nurse_defile",
+      "reason": "folded_alias",
+      "owner": "defilednursedroid2"
+    },
+    {
+      "charId": "nurse_mask",
+      "reason": "folded_alias",
+      "owner": "defilednursedroid1"
+    },
+    {
+      "charId": "spy",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "tainted_rusher",
+      "reason": "folded_alias",
+      "owner": "rusher"
+    },
+    {
+      "charId": "turret_bot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "zaika_peers",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "zaika_pets",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "carls_robot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "naleen_futa",
+      "reason": "folded_alias",
+      "owner": "naleen"
+    },
+    {
+      "charId": "zil_bow_challenger",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "zil_spear_challenger",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "hardlightnagasuitstorage",
+      "reason": "technical_stub"
+    },
+    {
+      "charId": "hardlighttaursuitstorage",
+      "reason": "technical_stub"
+    },
+    {
+      "charId": "destruction_unit",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "gold_myr_bathers",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "gold_myr_guard",
+      "reason": "folded_alias",
+      "owner": "gold_myr_soldier"
+    },
+    {
+      "charId": "gold_myr_pilot",
+      "reason": "folded_alias",
+      "owner": "gold_myr_soldier"
+    },
+    {
+      "charId": "gold_myr_rebel",
+      "reason": "folded_alias",
+      "owner": "gold_myr_soldier"
+    },
+    {
+      "charId": "gold_myr_student",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "nyrean_cuntboy",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "nyrean_praetorians",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "red_myr_front_guard",
+      "reason": "folded_alias",
+      "owner": "red_myr_commando"
+    },
+    {
+      "charId": "maki",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "ancient_warbot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "cultist",
+      "reason": "folded_alias",
+      "owner": "divrani_cultist"
+    },
+    {
+      "charId": "gardener",
+      "reason": "folded_alias",
+      "owner": "divrani_gardener"
+    },
+    {
+      "charId": "johana_creed",
+      "reason": "folded_alias",
+      "owner": "johana"
+    },
+    {
+      "charId": "kihan_armature",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "rummaiyael",
+      "reason": "folded_alias",
+      "owner": "rummi"
+    },
+    {
+      "charId": "bounty_gryvain",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "consentacle_vines",
+      "reason": "folded_alias",
+      "owner": "consentacle"
+    },
+    {
+      "charId": "creation_doctor",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "gold_remnant_officer",
+      "reason": "folded_alias",
+      "owner": "gold_remnant_fighter"
+    },
+    {
+      "charId": "taursuit",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "ben",
+      "reason": "folded_alias",
+      "owner": "bess"
+    },
+    {
+      "charId": "hand_so_robot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "male_rahn",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "message_drones",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "rocket_pods",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "vending_machine",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "dahlia_sloan",
+      "reason": "folded_alias",
+      "owner": "dahlia"
+    },
+    {
+      "charId": "vending_machine_chan",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "cherrys_slut_wall",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "cyberpunk_secops_female",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "cyberpunk_secops_male",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "excavation_robot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "gryvain_orgy_girl",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "human_orgy_girl",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "laquine_gangbang",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "mining_robot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "overseer",
+      "reason": "folded_alias",
+      "owner": "maike"
+    },
+    {
+      "charId": "overseer_maike",
+      "reason": "folded_alias",
+      "owner": "maike"
+    },
+    {
+      "charId": "patrol_bot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "rats_raiders",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "saeri_orgy_girl",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "jack_rival",
+      "reason": "folded_alias",
+      "owner": "rival"
+    },
+    {
+      "charId": "jill_rival",
+      "reason": "folded_alias",
+      "owner": "rival"
+    },
+    {
+      "charId": "alpha_behemoth",
+      "reason": "folded_alias",
+      "owner": "behemoth_alpha"
+    },
+    {
+      "charId": "ganger_grenadier",
+      "reason": "folded_alias",
+      "owner": "zaika_grenadier"
+    },
+    {
+      "charId": "ganger_gunner",
+      "reason": "folded_alias",
+      "owner": "zaika_gunner"
+    },
+    {
+      "charId": "ganger_heavy",
+      "reason": "folded_alias",
+      "owner": "zaika_heavy"
+    },
+    {
+      "charId": "ganger_rioter",
+      "reason": "folded_alias",
+      "owner": "zaika_rioter"
+    },
+    {
+      "charId": "ganger_techie",
+      "reason": "folded_alias",
+      "owner": "zaika_techie"
+    },
+    {
+      "charId": "goon_squad",
+      "reason": "folded_alias",
+      "owner": "zaika_goon_squad"
+    },
+    {
+      "charId": "hazard_trooper",
+      "reason": "folded_alias",
+      "owner": "zaika_hazardsuit_trooper"
+    },
+    {
+      "charId": "hover_drone",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "slamwulfe_drone",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "tech_savant",
+      "reason": "folded_alias",
+      "owner": "zaika_tech_savant"
+    },
+    {
+      "charId": "tech_thrall",
+      "reason": "folded_alias",
+      "owner": "zaika_tech_thrall"
+    },
+    {
+      "charId": "hyraxi_bike_raider",
+      "reason": "folded_alias",
+      "owner": "hyraxi_biker"
+    },
+    {
+      "charId": "nuka_psyker_drone",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "silicone_eater",
+      "reason": "folded_alias",
+      "owner": "the_silicone_eater"
+    },
+    {
+      "charId": "gold_myr_bandit",
+      "reason": "folded_alias",
+      "owner": "gold_myr_soldier"
+    },
+    {
+      "charId": "gold_remnant_brute",
+      "reason": "folded_alias",
+      "owner": "gold_remnant_fighter"
+    },
+    {
+      "charId": "heavy_munitions_bot",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "red_myr_bandit",
+      "reason": "folded_alias",
+      "owner": "red_myr_commando"
+    },
+    {
+      "charId": "fenris_drone",
+      "reason": "non_character_or_stub"
+    },
+    {
+      "charId": "jumper",
+      "reason": "folded_alias",
+      "owner": "bored_jumper"
+    }
+  ]
+}
